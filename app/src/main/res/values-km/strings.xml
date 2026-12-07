@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ចំណាយស្រីពៅ</string>
+    <string name="dashboard_title">កម្មវិធីតាមដានការចំណាយរបស់ស្រីពៅ</string>
+    <string name="month_total">ការចំណាយសរុបខែនេះ</string>
+    <string name="spending_by_category">ការចំណាយតាមប្រភេទ</string>
+    <string name="recent_expenses">ការចំណាយថ្មីៗ</string>
+    <string name="no_expenses">មិនទាន់មានការចំណាយនៅឡើយទេ</string>
+    <string name="add_expense">បន្ថែមការចំណាយ</string>
+    <string name="delete_expense">លុបការចំណាយ</string>
+    <string name="expense_deleted">បានលុបការចំណាយ</string>
+    <string name="undo">មិនធ្វើវិញ</string>
+    <string name="sample_remark">ការចំណាយគំរូ</string>
+    <string name="amount_usd">$%1$.2f</string>
+    <string name="amount_khr">%1$,.0f ៛</string>
+</resources>

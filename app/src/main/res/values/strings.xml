@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Sreypov Expense</string>
+    <string name="dashboard_title">Sreypov Expense Tracker</string>
+    <string name="month_total">This Month\'s Total Spending</string>
+    <string name="spending_by_category">Spending by Category</string>
+    <string name="recent_expenses">Recent Expenses</string>
+    <string name="no_expenses">No expenses yet</string>
+    <string name="add_expense">Add expense</string>
+    <string name="delete_expense">Delete expense</string>
+    <string name="expense_deleted">Expense deleted</string>
+    <string name="undo">Undo</string>
+    <string name="sample_remark">Sample expense</string>
+    <string name="amount_usd">$%1$.2f</string>
+    <string name="amount_khr">%1$,.0f ៛</string>
+</resources>

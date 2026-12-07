@@ -1,0 +1,10 @@
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="item_spacing">8dp</dimen>
+    <dimen name="small_spacing">4dp</dimen>
+    <dimen name="bar_height">12dp</dimen>
+    <dimen name="row_icon_size">40dp</dimen>
+    <!-- room below the last row so the FAB never covers it -->
+    <dimen name="list_bottom_padding">88dp</dimen>
+</resources>
